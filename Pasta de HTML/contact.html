@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | THE DAILY GRIND</title>
+    <link rel="stylesheet" href="/Assets/css/style.css">
+    <link rel="stylesheet" href="/Assets/css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="/Assets/img/genfavicon-32.png" type="image/png">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+<header class="header">
+    <div class="container">
+        <!-- LOGO (SÓ ESTA DIV) -->
+        <div class="logo">
+            <a href="index.html">
+                <img src="/Assets/img/logo-daily-grind.png" alt="Logo"> <!-- O "../" sobe um nível da pasta -->
+            </a>
+        </div>
+            
+            <!-- MENU DE NAVEGAÇÃO -->
+            <nav class="nav">
+                <a href="index.html">LAR</a>
+                <a href="menu.html">SERVIÇOS</a>
+                <a href="about.html">SOBRE NÓS</a>
+                <a href="contact.html" class="active">CONTATENOS</a>
+                <a href="#reserva" class="btn-reserva">RESERVAR SALA</a>
+            </nav>
+            
+            <!-- BOTÃO MENU MOBILE -->
+            <button class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="contato">
+        <div class="container">
+            <!-- TÍTULO DA PÁGINA -->
+            <h1 class="titulo-pagina">CONTATE-NOS</h1>
+            
+            <!-- SEÇÃO 1: INFORMAÇÕES DE CONTATO -->
+            <section class="contato-info">
+                <h2 class="subtitulo">ENTRE EM CONTATO</h2>
+                
+                <!-- LISTA DE CONTATOS - ÍCONES AO LADO -->
+                <div class="lista-contatos">
+                    
+                    <!-- TELEFONE -->
+                    <div class="contato-item">
+                        <!-- Ícone ao lado -->
+                        <div class="contato-icone">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <!-- Texto ao lado do ícone -->
+                        <div class="contato-texto">
+                            <h3>TELEFONE</h3>
+                            <p>+55 (XX) XXXX-XXXX</p>
+                        </div>
+                    </div>
+                    
+                    <!-- E-MAIL -->
+                    <div class="contato-item">
+                        <div class="contato-icone">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contato-texto">
+                            <h3>E-MAIL</h3>
+                            <p>hello@thedailygrind.com</p>
+                        </div>
+                    </div>
+                    
+                    <!-- WEBSITE -->
+                    <div class="contato-item">
+                        <div class="contato-icone">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contato-texto">
+                            <h3>WEBSITE</h3>
+                            <p>www.thedailygrind.com</p>
+                        </div>
+                    </div>
+                    
+                    <!-- ENDEREÇO -->
+                    <div class="contato-item">
+                        <div class="contato-icone">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contato-texto">
+                            <h3>ENDEREÇO</h3>
+                            <p>[Endereço a definir]</p>
+                        </div>
+                    </div>
+                    
+                </div> <!-- Fim da lista de contatos -->
+            </section>
+
+            <!-- SEÇÃO 2: FORMULÁRIO DE CONTATO -->
+            <section class="formulario-contato">
+                <h2 class="subtitulo">ENVIE UMA MENSAGEM</h2>
+                
+                <form class="form-contato">
+                    <!-- CAMPO NOME -->
+                    <div class="form-group">
+                        <label for="nome">
+                            <i class="fas fa-user"></i> Nome Completo:
+                        </label>
+                        <input type="text" id="nome" placeholder="Digite seu nome" required>
+                    </div>
+                    
+                    <!-- CAMPO E-MAIL -->
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fas fa-envelope"></i> E-mail:
+                        </label>
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+                    </div>
+                    
+                    <!-- CAMPO ASSUNTO -->
+                    <div class="form-group">
+                        <label for="assunto">
+                            <i class="fas fa-tag"></i> Assunto:
+                        </label>
+                        <select id="assunto">
+                            <option value="">Selecione um assunto</option>
+                            <option value="reserva">Reserva de Sala</option>
+                            <option value="cardapio">Dúvida sobre Cardápio</option>
+                            <option value="eventos">Informações sobre Eventos</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    
+                    <!-- CAMPO MENSAGEM -->
+                    <div class="form-group">
+                        <label for="mensagem">
+                            <i class="fas fa-comment"></i> Mensagem:
+                        </label>
+                        <textarea id="mensagem" placeholder="Como podemos ajudar você?" rows="5"></textarea>
+                    </div>
+                    
+                    <!-- BOTÃO ENVIAR -->
+                    <button type="submit" class="btn-enviar">
+                        <i class="fas fa-paper-plane"></i> ENVIAR MENSAGEM
+                    </button>
+                </form>
+            </section>
+
+            <!-- SEÇÃO 3: REDES SOCIAIS -->
+            <section class="redes-sociais">
+                <h2 class="subtitulo"></h2>
+                
+                <div class="redes-links">
+                    <a href="#" class="rede-social">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    
+                    <a href="#" class="rede-social">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    
+                    <a href="#" class="rede-social">
+                        <i class="fab fa-facebook"></i>
+                        <span>Facebook</span>
+                    </a>
+                    
+                    <a href="#" class="rede-social">
+                        <i class="fab fa-tiktok"></i>
+                        <span>TikTok</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 4: HORÁRIO DE FUNCIONAMENTO -->
+            <section class="horario">
+                <h2 class="subtitulo">
+                    <i class="fas fa-clock"></i> HORÁRIO DE FUNCIONAMENTO
+                </h2>
+                
+                <div class="horario-lista">
+                    <div class="horario-item">
+                        <span class="dia">Segunda a Sexta:</span>
+                        <span class="horas">7:00 - 22:00</span>
+                    </div>
+                    
+                    <div class="horario-item">
+                        <span class="dia">Sábado:</span>
+                        <span class="horas">8:00 - 23:00</span>
+                    </div>
+                    
+                    <div class="horario-item">
+                        <span class="dia">Domingo:</span>
+                        <span class="horas">9:00 - 20:00</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BOTÃO VOLTAR -->
+            <div class="voltar-home">
+                <a href="index.html" class="btn-voltar">
+                    <i class="fas fa-arrow-left"></i> VOLTAR PARA PÁGINA INICIAL
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container">
+            <!-- DIREITOS AUTORAIS -->
+            <div class="footer-copyright">
+                <p>&copy; 2024 THE DAILY GRIND | Café & Coworking Temático</p>
+            </div>
+            
+            <!-- MENSAGEM EM JAPONÊS -->
+            <div class="footer-mensagem">
+                <p class="texto-japones">お問い合わせありがとうございます</p>
+                <p class="traducao">(Obrigado pelo seu contato)</p>
+            </div>
+            
+            <!-- LINKS DO RODAPÉ -->
+            <div class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="menu.html">Cardápio</a> | 
+                <a href="about.html">Sobre</a> | 
+                <a href="contact.html">Contato</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="/Assets/js/main.js"></script>
+</body>
+</html>

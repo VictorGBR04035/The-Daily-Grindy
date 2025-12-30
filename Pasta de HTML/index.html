@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE DAILY GRIND | Café & Coworking</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/Assets/css/style.css">
+    <link rel="stylesheet" href="/Assets/css/reset.css">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="/Assets/img/genfavicon-32.png" type="image/png">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+<header class="header">
+    <div class="container">
+        <!-- LOGO (SÓ ESTA DIV) -->
+        <div class="logo">
+            <a href="index.html">
+                <img src="/Assets/img/logo-daily-grind.png" alt="Logo">
+            </a>
+        </div>
+
+        <!-- MENU -->
+        <nav class="nav">
+            <a href="index.html">LAR</a> 
+            <a href="menu.html">SERVIÇOS</a>
+            <a href="about.html">SOBRE NÓS</a>
+            <a href="contact.html">CONTATENOS</a>
+            <a href="Login.html" class="btn-login">LOGIN</a> <!-- SEPARADO -->
+        </nav>
+        
+        <!-- MENU MOBILE -->
+        <button class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="hero">
+        <div class="container">
+            <!-- TÍTULO PRINCIPAL (frase do seu design) -->
+            <h1 class="hero-title">
+                <span class="hero-line1">UM GOLE,</span> <!-- Linha 1 -->
+                <span class="hero-line2">E VOCÊ SENTE</span> <!-- Linha 2 -->
+                <span class="hero-line3">A EVOLUÇÃO</span> <!-- Linha 3 -->
+            </h1>
+            <br>
+        
+            <p class="subtitulo">CAFÉ & COWORKING TEMÁTICO</p> <br>
+            <p class="descricao">
+                Onde produtividade encontra inspiração, tecnologia abraça aconchego, 
+                e cada xícara é um ritual.
+            </p> <br>
+            
+            <div class="botoes">
+                <a href="menu.html" class="btn btn-primary">
+                    <i class="fas fa-mug-hot"></i>
+                    VER CARDÁPIO
+                </a>
+                <a href="#salas" class="btn btn-secundario">
+                    <i class="fas fa-laptop"></i>
+                    CONHEÇA NOSSAS SALAS
+                </a>
+            </div> <br>
+        </div> <!-- Fecha div.container -->
+    </section> <!-- Fecha section.hero -->
+
+
+
+    <!--===========================================================================================================================-->
+    <!-- SERVIÇOS -->
+    <section class="servicos">
+        <div class="container">
+            <h2 class="titulo-secao">NOSSOS SERVIÇOS</h2>
+            <p class="section-subtitle">Descubra tudo o que oferecemos para sua experiência única</p>
+            <br>
+
+            <div class="cards">
+                <!-- CARD 1 - CAFÉ -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>CAFÉS ESPECIAIS</h3>
+                    <p>Grãos selecionados, métodos de extração precisos e uma experiência sensorial completa.</p>
+                    <a href="menu.html" class="card-link">
+                        Ver cardápio <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div> <br>
+                
+                <!-- CARD 2 - ESTUDO -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>ESPAÇO PARA ESTUDO</h3>
+                    <p>Mesas individuais, silêncio garantido e toda a infraestrutura para focar nos estudos.</p>
+                    <a href="#estudo" class="card-link">
+                        Conhecer <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div> <br>
+                
+                <!-- CARD 3 - EVENTOS -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-house"></i>
+                    </div>
+                    <h3>EVENTOS TEMÁTICOS</h3>
+                    <p>Noites de jogos, encontros de estudo, workshops e experiências culturais japonesas.</p>
+                    <a href="#eventos" class="card-link">
+                        Programação <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div> <br>
+    </section>
+<!--===========================================================================================================================-->
+
+
+
+
+<!-- SEÇÃO SALAS -->
+<section id="salas" class="salas">
+    <div class="container">
+        <h2 class="titulo-secao">SALAS DE COWORKING</h2>
+        <div class="salas-grid">
+            <!-- Sala 1 -->
+            <div class="sala-card">
+                <div class="sala-imagem" style="background-image: url('/Assets/img/grupo6.jpg');"></div>
+                <div class="sala-info">
+                    <h3>SALA SILENCIOSA</h3>
+                    <p>Ambiente totalmente silencioso para trabalho focado</p>
+                    <ul class="sala-features">
+                        <li><i class="fas fa-wifi"></i> Wi-Fi 1Gbps</li>
+                        <li><i class="fas fa-plug"></i> Tomadas individuais</li>
+                        <li><i class="fas fa-laptop"></i> Monitor extra</li>
+                        <li><i class="fas fa-coffee"></i> Café incluso</li>
+                    </ul>
+                    <a href="#reserva" class="btn-reserva-sala">Reservar Agora</a>
+                </div>
+            </div>
+            
+            <!-- Sala 2 -->
+            <div class="sala-card">
+                <div class="sala-imagem" style="background-image: url('/Assets/img/grupo2.jpg');"></div>
+                <div class="sala-info">
+                    <h3>SALA COLABORATIVA</h3>
+                    <p>Espaço para reuniões e trabalho em equipe</p>
+                    <ul class="sala-features">
+                        <li><i class="fas fa-video"></i> Sistema de videoconferência</li>
+                        <li><i class="fas fa-chalkboard"></i> Quadro branco</li>
+                        <li><i class="fas fa-users"></i> Capacidade: 8 pessoas</li>
+                        <li><i class="fas fa-print"></i> Impressora disponível</li>
+                    </ul>
+                    <a href="#reserva" class="btn-reserva-sala">Reservar Agora</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- SEÇÃO ESTUDO -->
+<section id="estudo" class="estudo">
+    <div class="container">
+        <h2 class="titulo-secao">ESPAÇO PARA ESTUDO</h2>
+        <div class="estudo-conteudo">
+            <div class="estudo-info">
+                <h3>O ambiente perfeito para sua concentração</h3>
+                <p>Nosso espaço de estudo foi projetado para oferecer o máximo de conforto e produtividade:</p>
+                
+                <div class="vantagens-estudo">
+                    <div class="vantagem">
+                        <i class="fas fa-volume-mute"></i>
+                        <h4>Silêncio Absoluto</h4>
+                        <p>Ambiente com isolamento acústico e regras rigorosas de silêncio</p>
+                    </div>
+                    
+                    <div class="vantagem">
+                        <i class="fas fa-clock"></i>
+                        <h4>Horário Estendido</h4>
+                        <p>Aberto das 6h às 23h, inclusive nos finais de semana</p>
+                    </div>
+                    
+                    <div class="vantagem">
+                        <i class="fas fa-concierge-bell"></i>
+                        <h4>Serviço Completo</h4>
+                        <p>Café ilimitado, lanches saudáveis e água mineral</p>
+                    </div>
+                    
+                    <div class="vantagem">
+                        <i class="fas fa-lightbulb"></i>
+                        <h4>Iluminação Ideal</h4>
+                        <p>Luz natural abundante e iluminação LED regulável</p>
+                    </div>
+                </div>
+                
+                <div class="planos-estudo">
+                    <h4>Planos de Estudo:</h4>
+                    <div class="planos-grid">
+                        <div class="plano">
+                            <h5>Plano Hora</h5>
+                            <p class="preco">R$ 15/h</p>
+                            <p>Acesso por hora</p>
+                        </div>
+                        <div class="plano">
+                            <h5>Plano Diário</h5>
+                            <p class="preco">R$ 50/dia</p>
+                            <p>Acesso ilimitado no dia</p>
+                        </div>
+                        <div class="plano">
+                            <h5>Plano Mensal</h5>
+                            <p class="preco">R$ 350/mês</p>
+                            <p>Acesso ilimitado + 2 cafés diários</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="estudo-imagem">
+                <!-- Adicione uma imagem aqui -->
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- SEÇÃO EVENTOS -->
+<section id="eventos" class="eventos">
+    <div class="container">
+        <h2 class="titulo-secao">EVENTOS TEMÁTICOS</h2>
+        
+        <div class="calendario-eventos">
+            <!-- Evento 1 -->
+            <div class="evento-card">
+                <div class="evento-data">
+                    <span class="dia">20</span>
+                    <span class="mes">DEZ</span>
+                </div>
+                <div class="evento-info">
+                    <h3>Noite de Board Games</h3>
+                    <p class="evento-horario"><i class="far fa-clock"></i> 19h - 23h</p>
+                    <p>Traga seus amigos e descubra novos jogos de tabuleiro!</p>
+                    <span class="evento-tag">Japonesa</span>
+                    <a href="#inscricao" class="btn-evento">Inscrever-se</a>
+                </div>
+            </div>
+            
+            <!-- Evento 2 -->
+            <div class="evento-card">
+                <div class="evento-data">
+                    <span class="dia">25</span>
+                    <span class="mes">DEZ</span>
+                </div>
+                <div class="evento-info">
+                    <h3>Workshop: Latte Art</h3>
+                    <p class="evento-horario"><i class="far fa-clock"></i> 15h - 17h</p>
+                    <p>Aprenda a fazer desenhos incríveis no seu café com baristas profissionais</p>
+                    <span class="evento-tag">Gastronomia</span>
+                    <a href="#inscricao" class="btn-evento">Inscrever-se</a>
+                </div>
+            </div>
+            
+            <!-- Evento 3 -->
+            <div class="evento-card">
+                <div class="evento-data">
+                    <span class="dia">30</span>
+                    <span class="mes">DEZ</span>
+                </div>
+                <div class="evento-info">
+                    <h3>Study Group: Programação</h3>
+                    <p class="evento-horario"><i class="far fa-clock"></i> 18h - 21h</p>
+                    <p>Encontro para estudar em grupo com mentoria de desenvolvedores</p>
+                    <span class="evento-tag">Tecnologia</span>
+                    <a href="#inscricao" class="btn-evento">Inscrever-se</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cta-eventos">
+            <p>Quer sugerir ou organizar um evento? Entre em contato!</p>
+            <a href="contact.html" class="btn">Propor Evento</a>
+        </div>
+    </div>
+</section>
+
+    <!-- NOVA SEÇÃO: CARROSSEL DE PRODUTOS -->
+    <section class="carrossel-produtos">
+        <div class="container">
+            <h2 class="titulo-secao">DESTAQUES DA SEMANA</h2>
+            <p class="section-subtitle">Produtos especiais com preços imperdíveis</p>
+            
+            <div class="carrossel-container">
+                <button class="carrossel-btn carrossel-prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carrossel-track">
+                    <!-- Produto 1 -->
+                    <div class="produto-card">
+                        <div class="produto-imagem" style="background-image: url('/Assets/img/Frappes.jpg');"></div>
+                        <div class="produto-info">
+                            <h3>Café Frappés</h3>
+                            <p class="produto-desc">Especial da casa!</p>
+                            <div class="produto-preco">
+                                <span class="preco-original">R$ 4,00</span>
+                                <span class="preco-promo">R$ 3,60</span>
+                            </div>
+                            <a href="#" class="btn-produto">Adicionar ao Carrinho</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Produto 2 -->
+                    <div class="produto-card">
+                        <div class="produto-imagem" style="background-image: url('/Assets/img/Mint.jpg');"></div>
+                        <div class="produto-info">
+                            <h3>Café Mint Chocolate</h3>
+                            <p class="produto-desc">Feito na hora com amêndoas laminadas</p>
+                            <div class="produto-preco">
+                                <span class="preco-original">R$ 6,50</span>
+                                <span class="preco-promo">R$ 5,85</span>
+                            </div>
+                            <a href="#" class="btn-produto">Adicionar ao Carrinho</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Produto 3 -->
+                    <div class="produto-card">
+                        <div class="produto-imagem" style="background-image: url('/Assets/img/cafe.jpg');"></div>
+                        <div class="produto-info">
+                            <h3>Café Cold Brew</h3>
+                            <p class="produto-desc">Matcha premium japonês, grau cerimonial</p>
+                            <div class="produto-preco">
+                                <span class="preco-original">R$ 5,00</span>
+                                <span class="preco-promo">R$ 4,50</span>
+                            </div>
+                            <a href="#" class="btn-produto">Adicionar ao Carrinho</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Produto 4 -->
+                    <div class="produto-card">
+                        <div class="produto-imagem" style="background-image: url('/Assets/img/Mocha.jpg');"></div>
+                        <div class="produto-info">
+                            <h3>Café Mocha</h3>
+                            <p class="produto-desc">Café + sanduíche + água por 4 horas de estudo</p>
+                            <div class="produto-preco">
+                                <span class="preco-original">R$ 45,00</span>
+                                <span class="preco-promo">R$ 35,00</span>
+                            </div>
+                            <a href="#" class="btn-produto">Adicionar ao Carrinho</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carrossel-btn carrossel-next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="carrossel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOVA SEÇÃO: LOGUE PARA GANHAR DESCONTO -->
+    <section class="login-desconto">
+        <div class="container">
+            <div class="login-conteudo">
+                <div class="login-info">
+                    <h2><i class="fas fa-tag"></i> LOGUE E GANHE DESCONTO!</h2>
+                    <p class="login-texto">
+                        Crie sua conta ou faça login para desbloquear benefícios exclusivos:
+                    </p>
+                    
+                    <ul class="beneficios-lista">
+                        <li><i class="fas fa-check-circle"></i> <strong>10% de desconto</strong> na primeira compra</li>
+                        <li><i class="fas fa-check-circle"></i> Acumule <strong>pontos Grind</strong> a cada compra</li>
+                        <li><i class="fas fa-check-circle"></i> Acesso a <strong>promoções exclusivas</strong> para membros</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Reserva antecipada</strong> de salas e eventos</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Histórico de pedidos</strong> e recomendações personalizadas</li>
+                    </ul>
+                    
+                    <p class="login-chamada">
+                        Nosso sistema de CRUD permite que você gerencie completamente sua experiência:
+                        <strong>crie, edite, visualize e exclua</strong> suas reservas, favoritos e histórico de compras!
+                    </p>
+                    
+                    <div class="login-botoes">
+                        <a href="Login.html" class="btn btn-login-grande">
+                            <i class="fas fa-sign-in-alt"></i>
+                            FAZER LOGIN / CRIAR CONTA
+                        </a>   
+                    </div>
+                </div>
+                
+                <div class="login-ilustracao">
+                    <div class="ilustracao-conteudo">
+                        <i class="fas fa-crown"></i>
+                        <h3>ÁREA EXCLUSIVA</h3>
+                        <p>Acesso completo ao nosso CRUD personalizado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <br> <br>
+        <div class="container">
+    <h2 class="newsletter-titulo-novo">FIQUE POR DENTRO</h2>
+    
+    <p class="newsletter-descricao">
+        Estamos refinando os últimos detalhes. Seja o primeiro a novos serviços e o lançamento da nossa área exclusiva.
+    </p>
+
+    <form class="newsletter-form-novo" id="newsletter-form">
+        <div class="input-grupo">
+            <i class="fas fa-envelope"></i>
+            <input type="email" placeholder="Seu melhor e-mail aqui" name="email" required>
+        </div>
+        <button type="submit" class="btn-newsletter-submit-novo">
+            QUERO ENTRAR NA LISTA DE ESPERA!
+        </button>
+    </form>
+
+    <p class="newsletter-observacao-nova">
+        <i class="fas fa-lock"></i> Não enviaremos spam. Seu e-mail está seguro.
+    </p>
+
+    <div class="newsletter-progresso-novo">
+        <p class="progresso-percentagem">85% CONCLUÍDO</p>
+        <div class="barra-progresso-container-novo">
+            <div class="barra-progresso-fill-novo" style="width: 85%;"></div> 
+        </div>
+        <p class="progresso-estimativa-nova">
+            <i class="fas fa-rocket"></i> Lançamento estimado para o próximo mês!
+        </p>
+    </div>
+</div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 THE DAILY GRIND. Todos os direitos reservados.</p> 
+            <p class="agradecimento">
+                ありがとう - Obrigado por compartilhar este momento com a gente
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="/Assets/js/main.js"></script>
+    <script src="/Assets/js/home.js"></script>
+    </script>
+</body>
+</html>

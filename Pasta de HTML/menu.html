@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços | THE DAILY GRIND</title>
+
+    <link rel="stylesheet" href="/Assets/css/style.css">
+    <link rel="stylesheet" href="/Assets/css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="/Assets/img/genfavicon-32.png" type="image/png">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+<header class="header">
+    <div class="container">
+        <!-- LOGO (SÓ ESTA DIV) -->
+        <div class="logo">
+            <a href="index.html">
+                <img src="/Assets/img/logo-daily-grind.png" alt="Logo"> <!-- O "../" sobe um nível da pasta -->
+            </a>
+        </div>
+            
+            <!-- MENU DE NAVEGAÇÃO -->
+            <nav class="nav">
+                <a href="index.html">LAR</a>
+                <a href="menu.html" class="active">SERVIÇOS</a>
+                <a href="about.html">SOBRE NÓS</a>
+                <a href="contact.html">CONTATENOS</a>
+                <a href="Login.html" class="btn-login">LOGIN</a>
+                <a href="#reserva" class="btn-reserva">
+                    <i class="fas fa-calendar-alt"></i>
+                    RESERVAR SALA
+                </a>
+            </nav>
+            
+            <!-- BOTÃO MENU MOBILE -->
+            <button class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <!-- ============================================ -->
+    <!-- CONTEÚDO PRINCIPAL - SERVIÇOS -->
+    <!-- ============================================ -->
+    <main class="servicos-page">
+        <div class="container">
+            <!-- TÍTULO -->
+            <h1 class="titulo-pagina">NOSSOS SERVIÇOS</h1>
+            <p class="subtitulo-pagina">Mais que café, uma experiência completa</p>
+
+            <!-- ============================================ -->
+            <!-- SEÇÃO 1: BEBIDAS -->
+            <!-- ============================================ -->
+            <section class="categoria-servicos">
+                <h2 class="titulo-categoria">
+                    <i class="fas fa-mug-hot"></i> BEBIDAS
+                </h2>
+                
+                <div class="servicos-lista">
+                    <!-- CAFÉS QUENTES -->
+                    <div class="servico-grupo">
+                        <h3 class="grupo-titulo">CAFÉS ESPECIAIS</h3>
+                        <div class="itens-lista">
+                            <div class="item-servico">
+                                <span class="item-nome">Americano</span>
+                                <span class="item-preco">R$ 3.00</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Cappuccino</span>
+                                <span class="item-preco">R$ 3.50</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Double Espresso</span>
+                                <span class="item-preco">R$ 3.50</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Latte</span>
+                                <span class="item-preco">R$ 4.20</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Macchiato</span>
+                                <span class="item-preco">R$ 4.50</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Mint Chocolate</span>
+                                <span class="item-preco">R$ 5.25</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Mocha</span>
+                                <span class="item-preco">R$ 4.50</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">White Mocha</span>
+                                <span class="item-preco">R$ 5.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- BEBIDAS GELADAS -->
+                    <div class="servico-grupo">
+                        <h3 class="grupo-titulo">BEBIDAS GELADAS</h3>
+                        <div class="itens-lista">
+                            <div class="item-servico">
+                                <span class="item-nome">Cappuccino Gelado</span>
+                                <span class="item-preco">R$ 3.50</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Cold Brew</span>
+                                <span class="item-preco">R$ 3.50</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Iced Latte</span>
+                                <span class="item-preco">R$ 4.20</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Macchiato Gelado</span>
+                                <span class="item-preco">R$ 4.50</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Frappés</span>
+                                <span class="item-preco">R$ 5.25</span>
+                            </div>
+                            <div class="item-servico">
+                                <span class="item-nome">Café Gelado</span>
+                                <span class="item-preco">R$ 4.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================ -->
+            <!-- SEÇÃO 2: COWORKING & ESPAÇOS -->
+            <!-- ============================================ -->
+            <section class="categoria-servicos">
+                <h2 class="titulo-categoria">
+                    <i class="fas fa-door-open"></i> ESPAÇOS
+                </h2>
+                
+                <div class="servicos-grid">
+                    <!-- SALA INDIVIDUAL -->
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>SALA INDIVIDUAL</h3>
+                        <p>Espaço privativo para 1 pessoa. Ideal para trabalho focado ou estudos.</p>
+                        <ul class="servico-lista">
+                            <li><i class="fas fa-wifi"></i> Wi-Fi ultra-rápido</li>
+                            <li><i class="fas fa-plug"></i> Tomadas e USB</li>
+                            <li><i class="fas fa-headphones"></i> Isolamento acústico</li>
+                        </ul>
+                        <div class="servico-preco">
+                            <span class="preco">R$ 15/hora</span>
+                            <span class="preco-dia">R$ 60/dia</span>
+                        </div>
+                    </div>
+                    
+                    <!-- SALA DUPLA -->
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <h3>SALA DUPLA</h3>
+                        <p>Para 2 pessoas. Perfeito para reuniões, estudos em dupla ou trabalho colaborativo.</p>
+                        <ul class="servico-lista">
+                            <li><i class="fas fa-tv"></i> TV/Monitor</li>
+                            <li><i class="fas fa-chalkboard"></i> Quadro branco</li>
+                            <li><i class="fas fa-coffee"></i> Café incluso</li>
+                        </ul>
+                        <div class="servico-preco">
+                            <span class="preco">R$ 25/hora</span>
+                            <span class="preco-dia">R$ 100/dia</span>
+                        </div>
+                    </div>
+                    
+                    <!-- SALA GRUPO -->
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>SALA GRUPO (até 6)</h3>
+                        <p>Espaço para equipes. Reuniões, brainstorming, projetos em grupo.</p>
+                        <ul class="servico-lista">
+                            <li><i class="fas fa-video"></i> Sistema de videoconferência</li>
+                            <li><i class="fas fa-print"></i> Impressão gratuita</li>
+                            <li><i class="fas fa-water"></i> Água e café liberados</li>
+                        </ul>
+                        <div class="servico-preco">
+                            <span class="preco">R$ 40/hora</span>
+                            <span class="preco-dia">R$ 160/dia</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================ -->
+            <!-- SEÇÃO 3: EVENTOS & EXPERIÊNCIAS -->
+            <!-- ============================================ -->
+            <section class="categoria-servicos">
+                <h2 class="titulo-categoria">
+                    <i class="fas fa-calendar-star"></i> EVENTOS TEMÁTICOS
+                </h2>
+                
+                <div class="eventos-lista">
+                    <div class="evento-card">
+                        <h3>NOITE DE JOGOS</h3>
+                        <p><i class="far fa-calendar"></i> Toda quinta-feira, 19h</p>
+                        <p>Board games, jogos de tabuleiro e muito café. Traga seus amigos!</p>
+                        <span class="evento-preco">Entrada: R$ 20</span>
+                    </div>
+                    
+                    <div class="evento-card">
+                        <h3>WORKSHOP DE CAFÉ</h3>
+                        <p><i class="far fa-calendar"></i> Primeiro sábado do mês, 15h</p>
+                        <p>Aprenda sobre métodos de extração, torra e degustação de cafés especiais.</p>
+                        <span class="evento-preco">Inscrição: R$ 50</span>
+                    </div>
+                    
+                    <div class="evento-card">
+                        <h3>ESTUDO COLETIVO</h3>
+                        <p><i class="far fa-calendar"></i> Finais de semana, 9h-18h</p>
+                        <p>Ambiente silencioso com monitor para estudo em grupo. Ideal para provas.</p>
+                        <span class="evento-preco">R$ 20 (com café incluso)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================ -->
+            <!-- SEÇÃO 4: INFORMAÇÕES -->
+            <!-- ============================================ -->
+            <div class="info-servicos">
+                <div class="info-box">
+                    <i class="fas fa-clock"></i>
+                    <h3>HORÁRIO</h3>
+                    <p>Seg-Sex: 7h-22h<br>Sáb: 8h-23h<br>Dom: 9h-20h</p>
+                </div>
+                
+                <div class="info-box">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>RESERVAS</h3>
+                    <p>Reserve com 24h de antecedência. Cancelamento grátis até 12h antes.</p>
+                </div>
+                
+                <div class="info-box">
+                    <i class="fas fa-gift"></i>
+                    <h3>PACOTES</h3>
+                    <p>Pacote mensal com desconto. Consulte nossos planos corporativos.</p>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- BOTÃO RESERVA -->
+            <!-- ============================================ -->
+            <div class="cta-reserva">
+                <a href="#reserva" class="btn-reserva-grande">
+                    <i class="fas fa-calendar-check"></i>
+                    RESERVAR AGORA
+                </a>
+                <p class="cta-texto">Ou entre em contato: <a href="contact.html">Clique aqui</a></p>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- BOTÃO VOLTAR -->
+            <!-- ============================================ -->
+            <div class="voltar-home">
+                <a href="index.html" class="btn-voltar">
+                    <i class="fas fa-arrow-left"></i> VOLTAR PARA HOME
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- ============================================ -->
+    <!-- RODAPÉ -->
+    <!-- ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 THE DAILY GRIND | Serviços atualizados</p>
+            <p class="texto-japones">サービスメニュー</p>
+            <a href="contact.html">Precisa de ajuda? Fale conosco</a>
+            <a href="index.html">Voltar para Home</a>
+        </div>
+    </footer>
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <div class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="/Assets/js/main.js"></script>
+</body>
+</html>
